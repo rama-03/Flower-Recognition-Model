@@ -4,7 +4,9 @@ A simple image classification project that recognizes different flower species u
 
 ---
 
-# Step 1 — Collect the Training Images
+# Project Workflow
+
+## Step 1 — Collect the Training Images
 
 The first step was collecting images for each flower class that would be used to train the model.
 
@@ -20,7 +22,7 @@ The three classes are:
 
 ---
 
-# Step 2 — Train the Model Using Teachable Machine
+## Step 2 — Train the Model Using Teachable Machine
 
 After collecting the images, the **Teachable Machine** website was used to create an Image Project.
 
@@ -28,7 +30,7 @@ The collected images were uploaded into their corresponding classes, and the mod
 
 ---
 
-# Step 3 — Export the Trained Model
+## Step 3 — Export the Trained Model
 
 Once the training process was completed, the model was exported using:
 
@@ -43,7 +45,7 @@ These files are required to run the trained model outside of Teachable Machine.
 
 ---
 
-# Step 4 — Test the Model in Google Colab
+## Step 4 — Test the Model in Google Colab
 
 The exported model was then tested using **Google Colab**.
 
@@ -61,7 +63,7 @@ The Python code provided by **Teachable Machine** was then used to load the mode
 
 ---
 
-# Step 5 — Prediction Result
+## Step 5 — Prediction Result
 
 The model successfully identified the flower in the test image.
 
